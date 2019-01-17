@@ -1,14 +1,20 @@
 
- 
 
- 🌠 StarBlocks 📳 Android 🎮 Game 📲
-Coming Soon
-Our website is under construction, follow us for update now!
+** 🌠 StarBlocks 📳 Android 🎮 Game 📲**
+**🏆 CREDITS FOR THE DEVELOPMENT 📽️ **
 
-35 Days
-17 Hours
-50 Minutes
-39 Seconds
 
-Enter Email Address
-Subscribe
+****🐺 CREATED BY 🦈 MICHAEL JAMES HARDY 📳****
+
+
+
+****🦄 SPECIAL THANKS TO 🛡️****
+
+
+
+****🎖️ MY WIFE ( CRYSTAL MARIE HARDY ), OUR DAUGHTER ( ZOE HARDY )****
+
+****AND MY MOTHER ( SHER HARDY ). .. 🌤️****
+
+****ADDITIONAL THANKS TO GOOGLE DEVELOPERS AND GITHUB 🦂****
+***
